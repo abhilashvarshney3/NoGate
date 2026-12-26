@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#09090b"/>
+  <rect x="6" y="6" width="116" height="116" rx="23" stroke="#27272a" stroke-width="2"/>
+  <!-- Open gate pillars & arch -->
+  <path d="M28 96V42C28 31 37 24 48 24H80C91 24 100 31 100 42V96" stroke="#fafafa" stroke-width="7" stroke-linecap="round"/>
+  <!-- Left door (open) -->
+  <path d="M28 48L50 56V90L28 96" fill="#10b981" fill-opacity="0.22" stroke="#10b981" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Crisp center passage -->
+  <path d="M58 96V58C58 51 64 46 71 46" stroke="#fafafa" stroke-width="4.5" stroke-linecap="round" opacity="0.35"/>
+  <!-- Subtle NG monogram accents inside right side -->
+  <circle cx="84" cy="70" r="5" fill="#10b981"/>
+  <path d="M22 96H106" stroke="#52525b" stroke-width="4" stroke-linecap="round"/>
+</svg>
